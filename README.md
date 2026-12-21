@@ -1,5 +1,11 @@
 # Cifrador y descifrador XOR
 
+`python` · `bitwise-operations` · `education`
+
+> El ejemplo utiliza datos de demostración. Una transformación reversible por sí sola no acredita seguridad.
+
+[Archivo principal](#archivo-principal) · [Qué permite revisar](#qué-permite-revisar) · [Alcance](#alcance) · [Ejecutar la demostración](#ejecutar-la-demostración)
+
 Ejercicio de cifrado reversible de texto con XOR y claves de demostración.
 
 ## Archivo principal
